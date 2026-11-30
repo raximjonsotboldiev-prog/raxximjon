@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raximjon | Portfolio</title>
+</head>
+<body>
+  <header id="top-header">
+    <div id="header-inner">
+      <h1 id="brand-title">Raximjon</h1>
+      <nav id="main-nav">
+        <a href="#about">Men haqimda</a>
+        <a href="#skills">Ko'nikmalar</a>
+        <a href="#projects">Loyihalar</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="about">
+      <h2>Men haqimda</h2>
+      <p id="bio-text"></p>
+    </section>
+
+    <section id="skills">
+      <h2>Ko'nikmalar</h2>
+      <ul id="skills-list"></ul>
+    </section>
+
+    <section id="projects">
+      <h2>Loyihalar</h2>
+      <div id="projects-list"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Aloqa</h2>
+      <form id="contact-form">
+        <input type="text" id="sender-name" placeholder="Ismingiz" required>
+        <input type="text" id="sender-message" placeholder="Xabaringiz" required>
+        <button type="submit" id="submit-btn">Yuborish</button>
+      </form>
+      <p id="form-result"></p>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
